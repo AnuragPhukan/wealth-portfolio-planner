@@ -1,0 +1,12 @@
+spring:
+  datasource:
+    url: ${SPRING_DATASOURCE_URL:jdbc:postgresql://postgres:5432/wealthdb}
+    username: ${SPRING_DATASOURCE_USERNAME:wealth}
+    password: ${SPRING_DATASOURCE_PASSWORD:wealth}
+  data:
+    mongodb:
+      uri: ${SPRING_DATA_MONGODB_URI:mongodb://wealth:wealth@mongodb:27017/wealthlogs?authSource=admin}
+
+app:
+  cors:
+    allowed-origins: ${CORS_ALLOWED_ORIGINS:http://localhost:5173,http://localhost:8081}

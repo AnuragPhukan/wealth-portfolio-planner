@@ -1,0 +1,29 @@
+# OS and editor
+.DS_Store
+.idea/
+.vscode/
+
+# Environment
+.env
+.env.local
+*.local
+
+# Java
+backend/target/
+backend/.mvn/wrapper/maven-wrapper.jar
+
+# Node
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+*.tsbuildinfo
+coverage/
+
+# Logs
+*.log
+
+# Playwright and Cypress outputs
+test-results/
+playwright-report/
+cypress/videos/
+cypress/screenshots/
